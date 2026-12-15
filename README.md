@@ -75,3 +75,4 @@ Buffer sizes of 128 samples and above keep scene switching free of dropouts; sma
 Bitwig and Bitwig Studio are trademarks of Bitwig GmbH. Version 16 Track is a 16-track configuration of Bitwig Studio; features, licensing, and system requirements are set by Bitwig GmbH and may change between releases.
 
 <!-- m:117075a68a -->
+
